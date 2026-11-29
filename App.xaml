@@ -1,0 +1,7 @@
+<Application x:Class="Ela.Desktop.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="WindowBackground" Color="#050505" />
+    </Application.Resources>
+</Application>

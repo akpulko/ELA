@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ELA</AssemblyName>
+    <RootNamespace>Ela.Desktop</RootNamespace>
+    <Version>0.1.0</Version>
+    <ApplicationIcon>assets\ELA.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(ELA_CHECKPOINT_TEST)' == 'true'">
+    <DefineConstants>$(DefineConstants);ELA_CHECKPOINT_TEST</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="quality-checks/**/*.cs" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
+    <PackageReference Include="Haukcode.Mdns" Version="1.1.24" />
+    <Content Include="index.html" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="KokoroTtsWorker.py" CopyToOutputDirectory="PreserveNewest" />
+    <Resource Include="assets\ELA.ico" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="System.Speech" Version="10.0.0" />
+    <PackageReference Include="Vosk" Version="0.3.38" />
+  </ItemGroup>
+</Project>
